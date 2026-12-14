@@ -1,0 +1,21 @@
+{
+  "name": "codex-qwen",
+  "owner": {
+    "name": "core45"
+  },
+  "metadata": {
+    "description": "Codex commands for Qwen Code, as /codex.<name>.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "codex",
+      "description": "Use Codex from Qwen Code to review code or delegate tasks. Community port of openai/codex-plugin-cc.",
+      "version": "1.0.0",
+      "author": {
+        "name": "core45"
+      },
+      "source": "./plugins/codex"
+    }
+  ]
+}
